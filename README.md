@@ -84,7 +84,7 @@ Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi
 
 **Diğer Türkçe yamalarım:**
 
-- [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3848775853)
+- [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3862697489)
 - [Mafia: Definitive Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3852054131)
 - [Red Dead Redemption 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3862503227)
 
