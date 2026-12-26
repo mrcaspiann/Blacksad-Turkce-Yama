@@ -87,5 +87,6 @@ Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi
 - [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3862697489)
 - [Mafia: Definitive Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=3852054131)
 - [Red Dead Redemption 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3862503227)
+- [The Thaumaturge](https://steamcommunity.com/sharedfiles/filedetails/?id=3863766376)
 
 *Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. Blacksad, Juan Díaz Canales ve Juanjo Guarnido'nun eseridir. Pendulo Studios / Microids ile bağlantısı yoktur. Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.*
